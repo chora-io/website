@@ -1,4 +1,4 @@
-import { buildFeed } from "utils/buildFeed";
+import { buildFeed } from "utils";
 
 export const revalidate = false;
 

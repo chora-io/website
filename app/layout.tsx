@@ -11,6 +11,7 @@ const Layout = ({ children }: any) => (
       <link rel="alternate" type="application/rss+xml" title="rss" href="/feed/rss" />
       <link rel="alternate" type="application/atom+xml" title="atom" href="/feed/atom" />
       <link rel="alternate" type="application/feed+json" title="json" href="/feed/json" />
+      <link rel="alternate" type="application/opds+json" title="opds" href="/opds" />
     </head>
     <body>
       <ThemeContextProvider>

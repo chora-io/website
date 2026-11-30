@@ -1,12 +1,11 @@
 import { Feed } from "feed";
 import { getArtifacts } from "utils";
 
-// const SITE_URL = "http://localhost:3000";
-const SITE_URL = "https://chora.io";
+const SITE_URL = process.env.NODE_ENV === "production" ? "https://chora.io" : "http://localhost:3000";
 
 function getAllArtifacts() {
   return [
-    ...getArtifacts('choreography'),
+    ...getArtifacts('specifications').filter(a => a.status === "active"),
   ]
 }
 

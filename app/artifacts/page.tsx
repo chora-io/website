@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 async function getAllArtifacts() {
   return [
     { group: 'choreography', items: getArtifacts('choreography') },
+    { group: 'specifications', items: getArtifacts('specifications') },
   ]
 }
 

@@ -12,17 +12,17 @@
     "url": "https://github.com/chora-io/website"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "./scripts/build.sh && next dev",
+    "build": "./scripts/build.sh && next build",
     "lint": "next lint",
     "format": "prettier --write .",
-    "test": "echo 'test not configured'",
     "clean": "rm -rf .next dist node_modules"
   },
   "dependencies": {
     "feed": "^6",
     "gray-matter": "^4",
     "next": "^14",
+    "opds-ts": "^3",
     "react": "^18",
     "react-dom": "^18",
     "remark": "^15",
